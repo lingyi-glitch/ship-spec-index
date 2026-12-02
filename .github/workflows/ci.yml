@@ -1,0 +1,31 @@
+name: Windows tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - name: Compile application
+        run: python -m compileall -q ship_index.py shared_library.py maintainer.py viewer.py
+      - name: Index regression checks
+        run: python test_index.py
+      - name: Category regression checks
+        run: python test_categories.py
+      - name: Sharing and publication checks
+        run: python test_shared.py

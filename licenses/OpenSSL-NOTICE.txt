@@ -1,0 +1,9 @@
+OpenSSL runtime component
+
+This distribution includes libcrypto from the OpenSSL Project.
+OpenSSL 3 is licensed under the Apache License 2.0; see OpenSSL.txt.
+
+Upstream source and copyright notices:
+https://github.com/openssl/openssl/tree/openssl-3.0
+
+This attribution file is supplied by the ship-spec-index project.

@@ -1,0 +1,33 @@
+# Python and local development
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build output and temporary tests
+build/
+dist/
+.test-artifacts/
+*.spec
+*.exe
+*.dll
+*.pyd
+*.zip
+
+# Never publish library data or personal settings
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+.索引发布/
+维护工作区/
+查询缓存/
+设置-*.json
+*.lock
+.env
+.env.*
+!.env.example
